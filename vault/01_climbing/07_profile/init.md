@@ -1,0 +1,44 @@
+# profile / init
+
+- name: Nico
+- pronouns: 
+- date_of_birth: 2003-09-30
+- age: 22
+- height: 6 ft
+- weight: 165 lb
+- home_city: San Jose
+- time_zone: PST
+- primary_climbing_setting: gym bouldering
+- why_climb: fun + good workout; wants consistent improvement with health-based planning (WHOOP)
+- focus_interest: strengthen fingers, tendons, forearms, overall durability
+- goals_6mo: V7 (gym bouldering)
+- goals_12mo: V8-V9 depending on progress and growth rate; stay healthy with adequate rest
+- goals_2yr: around V10 (tentative)
+- comps_focus: no (recreational)
+- indoor_outdoor: mostly indoor; open to outdoor eventually
+- experience_climbing: 2 weeks consistent
+- current_level_bouldering: typically V3-V4; hardest V4 (lightly graded)
+- routes: not applicable (does not lead)
+- strengths_style: likes crimps; prefers power climbs
+- weaknesses_style: slabs less preferred; coordination hard but fun
+- limiter_current: forearms pump/burning 30-45 min into session; technique needs work
+- training_rotation: 3-day cycle (climb 1-1.5h + hangboard; lift + pull-ups + hangboard; rest with optional light hangboard)
+- training_notes: tends to rest too little on warmup and gets pumped early; hangboard after sessions
+- training_history: golf (age 8-16), tennis (2 years), weightlifting on/off since ~18 (bench 195 lb 1RM), basketball ~1 year
+- training_preferences: no strong love/hate preferences stated
+- current_injuries: none reported
+- past_injuries: none reported
+- skin_notes: dry skin, cracks sometimes and hurts; previously frequent flappers (now rare); uses pumice ball to increase tolerance
+- recovery_sleep: good
+- medical_constraints: none reported
+- time_budget_weekly: ~10 hours
+- preferred_session_length: climb ~2 hours; other days ~1 hour
+- preferred_days: any day (rest as needed)
+- preferred_time: start 7-8 am
+- equipment: hangboard, weights, rings, Tension board, Kilter board
+- access: climbs with friend; no coach; no regular outdoor trips
+- structure_preference: pretty structured with some flexibility
+- logging_preference: short bullets by default; more detail as needed
+- tracking_preferences: pump onset time; climbs attempted/completed per session; hangboard (edge mm, duration, sets); pain signals; skin condition
+- risk_tolerance: high; no notable fear of falling
+- notes_other: none
